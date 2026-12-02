@@ -233,6 +233,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0572-subtree-of-another-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -269,6 +270,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0572-subtree-of-another-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -292,6 +294,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0572-subtree-of-another-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0617-merge-two-binary-trees) |
 | [0872-leaf-similar-trees](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0965-univalued-binary-tree) |
@@ -305,6 +308,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0226-invert-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0617-merge-two-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0965-univalued-binary-tree) |
 ## Bubble Sort
 |  |
