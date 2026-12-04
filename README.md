@@ -58,6 +58,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3174-clear-digits](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3174-clear-digits) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
@@ -122,6 +123,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3884-first-matching-character-from-both-ends) |
 ## Design
 |  |
 | ------- |
