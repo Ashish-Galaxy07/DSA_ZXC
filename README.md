@@ -247,6 +247,7 @@
 | [0872-leaf-similar-trees](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0965-univalued-binary-tree) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -289,6 +290,7 @@
 | [0872-leaf-similar-trees](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0965-univalued-binary-tree) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -312,6 +314,7 @@
 | [0872-leaf-similar-trees](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0965-univalued-binary-tree) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
