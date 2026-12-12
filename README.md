@@ -34,6 +34,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -95,6 +96,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1859-sorting-the-sentence](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/1859-sorting-the-sentence) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -183,6 +185,7 @@
 | [0881-boats-to-save-people](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0881-boats-to-save-people) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -201,6 +204,7 @@
 | [1512-number-of-good-pairs](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/1512-number-of-good-pairs) |
 | [2469-convert-the-temperature](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/3871-count-commas-in-range-ii) |
