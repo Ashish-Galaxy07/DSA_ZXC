@@ -6,6 +6,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0198-house-robber](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0229-majority-element-ii) |
@@ -238,6 +239,7 @@
 | [0101-symmetric-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0112-path-sum) |
@@ -265,6 +267,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0268-missing-number](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0268-missing-number) |
 | [0450-delete-node-in-a-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0450-delete-node-in-a-bst) |
@@ -287,6 +290,7 @@
 | [0101-symmetric-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0112-path-sum) |
@@ -398,4 +402,8 @@
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0572-subtree-of-another-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
