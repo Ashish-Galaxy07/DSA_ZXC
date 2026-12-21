@@ -250,6 +250,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0404-sum-of-left-leaves) |
 | [0450-delete-node-in-a-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0450-delete-node-in-a-bst) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0572-subtree-of-another-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0590-n-ary-tree-postorder-traversal) |
@@ -271,6 +272,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0268-missing-number](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0268-missing-number) |
 | [0450-delete-node-in-a-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0450-delete-node-in-a-bst) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -301,6 +303,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0404-sum-of-left-leaves) |
 | [0450-delete-node-in-a-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0450-delete-node-in-a-bst) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0617-merge-two-binary-trees) |
@@ -330,6 +333,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0404-sum-of-left-leaves) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0572-subtree-of-another-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ashish-Galaxy07/DSA_ZXC/tree/master/0590-n-ary-tree-postorder-traversal) |
